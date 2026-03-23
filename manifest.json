@@ -1,0 +1,26 @@
+{
+  "name": "Flydoubt – NEET & JEE AI Tutor",
+  "short_name": "Flydoubt",
+  "description": "Your personal AI tutor for NEET and JEE exam preparation. Get step-by-step solutions instantly.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b1a",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education"],
+  "lang": "en"
+}
